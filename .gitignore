@@ -1,0 +1,27 @@
+# ---- Android / Gradle ----
+.gradle/
+**/build/
+local.properties
+*.iml
+.idea/
+captures/
+.cxx/
+
+# ---- Python / tooling ----
+.venv/
+__pycache__/
+*.pyc
+
+# ---- macOS ----
+.DS_Store
+
+# ---- Large model artifacts (NOT committed) ----
+# Raw weights, intermediates and training data are regenerated, not stored.
+my_phishing_model_v2-*.zip
+good_data_set.zip
+model_src/
+build_model/model_fp32.onnx
+build_model/model_int8.onnx
+
+# The quantized runtime model (sdk/src/main/assets/*.onnx) IS committed via Git LFS
+# (see .gitattributes).
